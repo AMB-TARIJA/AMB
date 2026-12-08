@@ -1,4 +1,4 @@
-[index (langpageAMB).html](https://github.com/user-attachments/files/36047698/index.langpageAMB.html)
+(https://github.com/AMB.html)
 # AMB
 Asociación de Municipalidades Bolivia
 <!doctype html>
